@@ -1,0 +1,2 @@
+# index
+pagina simple
